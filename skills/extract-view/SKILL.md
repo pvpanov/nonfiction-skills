@@ -22,7 +22,7 @@ The core failure to prevent: an articulate model offers a plausible synthesis ea
 | *"Does this outline or draft hang together? Reverse-outline or check section/paragraph handovers"* | `structure-nonfiction` (`review` mode) |
 | *"Run domain/technical/voice/disclosure review or full publication workflow"* | The calling project's own review workflow |
 
-**Data & profile rule:** All subject state lives in the calling project or chat, never inside this skill. If the calling project keeps a voice profile of the subject, it may inform *how* to question and audit voice—never *what* the subject thinks on today's topic, and never apply the owner's profile when interviewing someone else. Keep private profile folders closed in any harness the project has not cleared to read them.
+**Data & profile rule:** All subject state lives in the calling project or chat, never inside this skill. Every example in this skill and its references is synthetic: never add a real subject's notes, phrases, or views here. If the calling project keeps a voice profile of the subject, it may inform *how* to question and audit voice—never *what* the subject thinks on today's topic, and never apply the owner's profile when interviewing someone else. Keep private profile folders closed in any harness the project has not cleared to read them.
 
 | When | Read |
 | --- | --- |
